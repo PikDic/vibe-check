@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Counter poster</title><link rel="icon" href="/static/icon.svg"><link rel="stylesheet" href="/static/base.css">
+<style>
+@page{size:A5;margin:0}
+body{background:#eee7d8;display:grid;place-items:center;padding:16px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#p{background:var(--sun);width:min(148mm,100%);aspect-ratio:148/210;padding:7%;display:flex;flex-direction:column;justify-content:space-between;text-align:center;container-type:inline-size;overflow:hidden}
+h1{font-size:19cqw;line-height:.88;text-wrap:balance}h1.long{font-size:13.5cqw}#hi{font-size:5.4cqw;margin-top:.5em;font-weight:600}
+#who{position:relative;width:92%;margin:auto;aspect-ratio:1}#who .m,#who .e{display:none}
+img{position:absolute;inset:0;margin:auto;width:50%;border-radius:5%;background:#fff}
+footer{font-size:4.8cqw}footer b{display:block;font:400 7.5cqw/1.1 Modak,Hind,sans-serif}
+button{margin:14px 0;background:#fff}
+@media print{body{background:none;padding:0}button{display:none}#p{width:148mm;height:209mm;aspect-ratio:auto}}
+</style></head><body><div id="p"><div><h1></h1><p id="hi">Scan karo, 5 second bolo. बस।</p></div><div id="who"><div id="b"></div><img alt="QR code"></div><footer><b></b>No app. No form.</footer></div><button>Print</button>
+<script type="module" src="/static/poster.js"></script></body></html>

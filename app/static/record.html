@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffb703"><title>Say it in 5 seconds</title><link rel="icon" href="/static/icon.svg">
+<link rel="stylesheet" href="/static/base.css"><link rel="stylesheet" href="/static/record.css"></head>
+<body>
+<header><b id="shop"></b><button class="plain" id="lang">हिंदी</button></header>
+<main>
+ <section id="ask" hidden>
+  <h1 id="title"></h1>
+  <button id="mic" aria-describedby="note">
+   <svg class="v" viewBox="0 0 200 200" aria-hidden="true"><g id="ticks"></g><path class="b" id="body"/><g id="eyes"><ellipse class="e" cx="80" cy="86" rx="6" ry="9"/><ellipse class="e" cx="120" cy="86" rx="6" ry="9"/></g><path class="m" id="still" d="M86 120H114"/><ellipse class="o" id="mouth" cx="100" cy="122" rx="14" ry="3" hidden/></svg>
+   <span id="pill"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="2.5" width="7" height="12" rx="3.5"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5"/></svg><span id="state" role="status"></span></span></button>
+  <p id="problem" class="big" role="alert"></p>
+  <div id="faces"><p data-t="quiet"></p><div><button data-face="happy" data-l="happy"></button><button data-face="mixed" data-l="mixed"></button><button data-face="unhappy" data-l="unhappy"></button></div></div>
+  <p id="note"></p>
+  <div id="fixed" hidden></div>
+ </section>
+ <section id="done" hidden>
+  <button id="yours"></button>
+  <h1 data-t="thanks"></h1>
+  <p id="sentto"></p><audio id="play" hidden></audio>
+  <div class="card">
+   <label id="sharebox" class="sw"><input type="checkbox" id="share"><i></i><span id="sharet"></span></label>
+   <form id="call"><label for="phone" data-t="callq"></label><div class="row"><input id="phone" type="tel" inputmode="tel" autocomplete="tel"><button class="solid" data-t="callb"></button></div><p id="callok" role="status"></p></form>
+  </div>
+  <p id="google" hidden><a target="_blank" rel="noopener" data-t="google"></a></p>
+  <button class="plain" id="undo" data-t="undo"></button>
+ </section>
+ <section id="gone" hidden><h1 id="gonemsg"></h1></section>
+</main>
+<script type="module" src="/static/record.js"></script></body></html>

@@ -1,0 +1,21 @@
+# Lines read out by three synthetic Hindi voices (Piper). NOT real customers. text<TAB>overall<TAB>topics
+बाल बहुत अच्छे काटे	happy	quality+
+स्टाफ ने ठीक से बात नहीं की	unhappy	staff-
+बहुत देर तक इंतज़ार करना पड़ा	unhappy	wait-
+खाना अच्छा था लेकिन महंगा था	mixed	quality+ price-
+टॉयलेट बहुत गंदा था	unhappy	clean-
+सब कुछ बढ़िया था	happy	
+डॉक्टर साहब ने आराम से समझाया	happy	staff+
+एक घंटा लाइन में खड़ा रहा	unhappy	wait-
+चाय ठंडी थी मज़ा नहीं आया	unhappy	quality-
+दाम बिल्कुल सही है	happy	price+
+पार्किंग की जगह नहीं है	unhappy	place-
+सर्विस फास्ट थी और स्टाफ भी अच्छा था	happy	wait+ staff+
+बिल में ज़्यादा पैसे लगा दिए	unhappy	price-
+ठीक ठाक था कुछ खास नहीं	mixed	
+बहुत साफ सुथरी जगह है	happy	clean+
+फेशियल के बाद एलर्जी हो गई	unhappy	quality-
+गाड़ी की सर्विस अच्छी हुई	happy	quality+
+दोबारा कभी नहीं आऊँगा	unhappy	
+माहौल बहुत अच्छा है	happy	place+
+रिसेप्शनिस्ट बहुत रूड थी	unhappy	staff-

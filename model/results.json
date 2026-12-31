@@ -1,0 +1,161 @@
+{
+ "mabsa-en": {
+  "n": 500,
+  "tfidf": {
+   "mood": 0.8,
+   "topics": 0.666
+  },
+  "untrained": {
+   "mood": 0.786,
+   "topics": 0.566
+  },
+  "words": {
+   "mood": 0.436,
+   "topics": 0.381
+  },
+  "ours": {
+   "mood": 0.88,
+   "topics": 0.785
+  }
+ },
+ "mabsa-hinglish": {
+  "n": 500,
+  "tfidf": {
+   "mood": 0.782,
+   "topics": 0.631
+  },
+  "untrained": {
+   "mood": 0.648,
+   "topics": 0.415
+  },
+  "words": {
+   "mood": 0.24,
+   "topics": 0.318
+  },
+  "ours": {
+   "mood": 0.802,
+   "topics": 0.674
+  }
+ },
+ "mabsa-hi": {
+  "n": 500,
+  "tfidf": {
+   "mood": 0.728,
+   "topics": 0.544
+  },
+  "untrained": {
+   "mood": 0.738,
+   "topics": 0.552
+  },
+  "words": {
+   "mood": 0.13,
+   "topics": 0.118
+  },
+  "ours": {
+   "mood": 0.816,
+   "topics": 0.733
+  }
+ },
+ "indic-en": {
+  "n": 500,
+  "tfidf": {
+   "mood": 0.676,
+   "topics": null
+  },
+  "untrained": {
+   "mood": 0.78,
+   "topics": null
+  },
+  "words": {
+   "mood": 0.364,
+   "topics": null
+  },
+  "ours": {
+   "mood": 0.86,
+   "topics": null
+  }
+ },
+ "indic-hi": {
+  "n": 500,
+  "tfidf": {
+   "mood": 0.564,
+   "topics": null
+  },
+  "untrained": {
+   "mood": 0.738,
+   "topics": null
+  },
+  "words": {
+   "mood": 0.044,
+   "topics": null
+  },
+  "ours": {
+   "mood": 0.862,
+   "topics": null
+  }
+ },
+ "indic-hinglish": {
+  "n": 500,
+  "tfidf": {
+   "mood": 0.646,
+   "topics": null
+  },
+  "untrained": {
+   "mood": 0.562,
+   "topics": null
+  },
+  "words": {
+   "mood": 0.352,
+   "topics": null
+  },
+  "ours": {
+   "mood": 0.72,
+   "topics": null
+  }
+ },
+ "hand": {
+  "n": 113,
+  "tfidf": {
+   "mood": 0.664,
+   "topics": 0.721
+  },
+  "untrained": {
+   "mood": 0.646,
+   "topics": 0.441
+  },
+  "words": {
+   "mood": 0.327,
+   "topics": 0.409
+  },
+  "ours": {
+   "mood": 0.894,
+   "topics": 0.767
+  }
+ },
+ "hand_by_topic": {
+  "staff": {
+   "f1": 0.744,
+   "n": 19
+  },
+  "wait": {
+   "f1": 0.791,
+   "n": 21
+  },
+  "quality": {
+   "f1": 0.691,
+   "n": 38
+  },
+  "price": {
+   "f1": 0.824,
+   "n": 17
+  },
+  "clean": {
+   "f1": 0.87,
+   "n": 11
+  },
+  "place": {
+   "f1": 0.857,
+   "n": 9
+  }
+ }
+}

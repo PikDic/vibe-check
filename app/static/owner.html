@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffb703"><title>VibeCheck</title><link rel="icon" href="/static/icon.svg">
+<link rel="stylesheet" href="/static/base.css"><link rel="stylesheet" href="/static/owner.css"></head><body>
+
+<div id="door" hidden>
+  <div class="pitch">
+    <div id="crew"></div>
+    <h1>They won't type it. They'll say it.</h1>
+    <p>Put a code on your counter. Customers tap once and talk for 5 seconds. You see what to fix.</p>
+  </div>
+  <form id="enter">
+    <h2 id="entertitle">Open your shop</h2>
+    <label id="shopbox">Shop name<input id="shopname" maxlength="60" autocomplete="organization"></label>
+    <label>Phone or email<input id="login" autocomplete="username" required minlength="3"></label>
+    <label>Password<input id="pw" type="password" required minlength="8" autocomplete="new-password"></label>
+    <p class="err" id="entererr" role="alert"></p>
+    <button class="solid" id="go">Start</button>
+    <button type="button" class="plain" id="swap">I already have a shop</button>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <header>
+    <b id="name"></b>
+    <nav id="nav" aria-label="Pages"></nav>
+  </header>
+
+  <div data-view="home">
+    <section id="scene">
+      <div class="say">
+        <h1 id="finding"></h1>
+        <p id="sub"></p>
+        <div class="pick"><select id="days" aria-label="Period"><option value="1">Today</option><option value="7" selected>Last 7 days</option><option value="14">Last 14 days</option><option value="30">Last 30 days</option></select><select id="spot" aria-label="Code"></select></div>
+      </div>
+      <div class="room"><div id="bubble" hidden></div><div id="crowd"></div></div>
+    </section>
+    <main class="cols">
+      <div>
+        <section id="calls"><h2>Needs you</h2><p class="quiet">Serious ones are a best guess, so some can be missed. Play the unhappy ones too.</p><div id="calllist"></div><details id="more"><summary></summary><div id="morelist"></div></details>
+          <details id="waiting"><summary></summary><div id="waitlist"></div></details>
+          <details id="listen"><summary></summary><div id="listenlist"></div></details></section>
+        <section id="told"><h2 id="fixhead">Fix it, then say so</h2>
+          <div id="tipbox"><p>Things to try:</p><ul id="tips"></ul></div>
+          <p>Done something? Post it. The next customers who scan will see it, and you will see if complaints drop.</p>
+          <form id="fixform"><select id="fixtopic" aria-label="What you fixed"></select><div class="row"><input id="fixdid" maxlength="90" minlength="3" required aria-label="What you did" placeholder="Added a second barber on Sundays"><button class="solid">Post</button></div></form>
+          <div id="fixes"></div></section>
+      </div>
+      <div>
+        <section id="won" hidden><h2 id="wonhead"></h2><div id="wonbars"></div><p class="quiet">Unhappy customers on WhatsApp. Only their own yes counts.</p></section>
+        <section><h2>What they talk about</h2><div id="topics"></div></section>
+        <section><h2>Mood by day</h2><div id="chart" role="img"></div><div id="dates" aria-hidden="true"></div><p class="key"><i class="happy"></i>Happy <i class="mixed"></i>Mixed <i class="unhappy"></i>Unhappy</p></section>
+        <section id="codebox"><h2>By code</h2><div id="codes"></div></section>
+        <section><h2>Do people finish?</h2><div id="funnel"></div></section>
+      </div>
+    </main>
+  </div>
+
+  <main data-view="reviews" hidden>
+    <div class="head"><h1>Every word</h1><div class="chips" id="filter" role="group" aria-label="Show"></div></div>
+    <div id="list"></div>
+  </main>
+
+  <main data-view="ask" hidden>
+    <div class="head"><h1>Ask a customer</h1></div>
+    <div class="cols"><section><p>Right after a visit or a delivery, send them their own link on WhatsApp. You pick the person there, so their number never comes here.</p>
+      <form id="askform"><label>First name<input id="askname" maxlength="40" required autocomplete="off"></label><label>Code<select id="askspot"></select></label><button class="solid">Open WhatsApp</button><p class="err" id="askerr" role="alert"></p></form></section>
+      <section><h2 id="asksum"></h2><div id="asks"></div></section></div>
+  </main>
+
+  <main data-view="praise" hidden>
+    <div class="head"><h1>Show off</h1><p>Happy words from customers who said you can share them. Pick one and post it as a picture.</p></div>
+    <div class="cols" id="studio"><div id="quotes"></div><div id="maker"><canvas id="card" width="1080" height="1080" aria-label="Picture preview"></canvas>
+      <div class="acts"><button id="tint">Change colour</button><button class="solid" id="save">Save picture</button><button id="post" hidden>Share</button></div></div></div>
+    <p id="nopraise" hidden></p>
+  </main>
+
+  <main data-view="setup" hidden>
+    <div class="head"><h1>Your codes</h1><p>One for each counter, table or staff member, each with its own question.</p></div>
+    <div id="spots"></div>
+    <form id="addspot"><label>New code<input id="spotname" placeholder="Chair 2" maxlength="40" required></label><label>Question, if you want your own<input id="spotq" placeholder="How is the haircut?" maxlength="60"></label><button class="solid">Add</button></form>
+    <section id="wa"><h2>Answer on WhatsApp</h2><p id="watext"></p><div class="acts"><button class="solid" id="waconnect">Connect my WhatsApp</button><button class="plain" id="wacut">Disconnect</button></div><p class="err" id="waerr" role="alert"></p></section>
+    <h2>Settings</h2>
+    <form id="settings">
+      <label>Shop name<input id="s-name" required maxlength="60"></label>
+      <label>Google review link. Every customer sees it, happy or not.<input id="s-google" type="url" placeholder="https://g.page/r/..."></label>
+      <label>Email me serious complaints and call-back requests<input id="s-mail" type="email"></label>
+      <p id="mailnote" hidden>Email is not set up on this server yet, so alerts only show here.</p>
+      <label>Delete recordings, names and phone numbers after this many days<input id="s-days" type="number" min="1" max="180" required></label>
+      <p class="err" id="seterr" role="alert"></p>
+      <button class="solid">Save</button>
+    </form>
+    <p class="foot"><a href="/api/export.csv">Download everything as a spreadsheet</a><button class="plain" id="out">Log out</button></p>
+  </main>
+</div>
+<script type="module" src="/static/owner/main.js"></script></body></html>

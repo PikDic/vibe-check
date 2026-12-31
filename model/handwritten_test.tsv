@@ -1,0 +1,115 @@
+# Written by hand before the training phrases existed. NOT real customer speech. text<TAB>overall<TAB>aspects
+bhaiya haircut toh ekdum mast kiya aapne	happy	quality+
+baal theek kaate but aadha ghanta baitha ke rakha	mixed	quality+ wait-
+bohot der lagi yaar aur kisi ne pucha bhi nahi	unhappy	wait- staff-
+doctor sahab ne araam se samjhaya thank you	happy	staff+
+clinic mein bheed thi number aane mein do ghante lag gaye	unhappy	wait-
+receptionist ka baat karne ka tareeka bilkul pasand nahi aaya	unhappy	staff-
+chai thandi thi	unhappy	quality-
+samosa garam tha maza aa gaya	happy	quality+
+washroom bahut ganda tha please dhyan do	unhappy	clean-
+sab kuch saaf suthra tha accha laga	happy	clean+
+itne paise le liye aur kaam aadha hi kiya	unhappy	price- quality-
+daam bilkul sahi hai aur kaam bhi pakka	happy	price+ quality+
+bike ki service achhi hui awaaz ab nahi aa rahi	happy	quality+
+gaadi wapas mili toh scratch laga hua tha	unhappy	quality-
+bola tha paanch baje denge mili raat ko nau baje	unhappy	wait-
+time pe delivery mil gayi thanks	happy	wait+
+parking ki koi jagah hi nahi hai yahan	unhappy	place-
+andar AC nahi chal raha tha garmi se haal kharab	unhappy	place-
+mahaul badhiya hai gaane bhi acche the	happy	place+
+theek hai kuch khaas nahi	mixed	
+okay tha average	mixed	
+staff bahut sweet hai lekin thoda mehnga hai	mixed	staff+ price-
+khana tasty tha par table chipchipa tha	mixed	quality+ clean-
+the lady at the counter was super helpful	happy	staff+
+waited forty five minutes for a ten minute checkup	unhappy	wait-
+honestly best facial I have ever had	happy	quality+
+they charged me extra without telling me	unhappy	price-
+towels were dirty and smelled bad	unhappy	clean-
+quick service in and out in ten minutes loved it	happy	wait+
+the place is too cramped nowhere to sit	unhappy	place-
+great coffee but the music was way too loud	mixed	quality+ place-
+nice people good price will come again	happy	staff+ price+
+the trainer keeps looking at his phone	unhappy	staff-
+machines are old and half of them don't work	unhappy	quality-
+gym is clean and the trainers actually correct your form	happy	clean+ staff+
+my phone screen cracked again in two days	unhappy	quality-
+fixed my laptop the same day amazing	happy	quality+ wait+
+it was fine nothing special	mixed	
+blouse ki fitting ekdum perfect aayi hai	happy	quality+
+silai do din mein khul gayi	unhappy	quality-
+kapde time par nahi diye shaadi nikal gayi	unhappy	wait-
+masterji bahut pyaar se baat karte hain	happy	staff+
+daant ka ilaaj karwaya bilkul dard nahi hua	happy	quality+
+dentist ne jaldi jaldi mein kar diya ab bhi dard hai	unhappy	quality-
+bill mein GST do baar laga diya	unhappy	price-
+sasta aur tikau	happy	price+ quality+
+paisa vasool	happy	price+
+loot rahe ho aap log	unhappy	price-
+staff ko tameez sikhao pehle	unhappy	staff-
+sab log bade helpful the especially Ravi bhaiya	happy	staff+
+mera order hi galat aaya	unhappy	quality-
+biryani mein baal nikla chhee	unhappy	quality- clean-
+roti kacchi thi aur waiter ne suna hi nahi	unhappy	quality- staff-
+portion chota ho gaya hai rate badh gaya hai	unhappy	quality- price-
+fast service thi khana bhi garam aaya	happy	wait+ quality+
+bacchon ke khelne ki jagah hai bahut accha laga	happy	place+
+glass saaf nahi the	unhappy	clean-
+floor chamak raha tha very hygienic	happy	clean+
+sir padhate accha hain par batch hamesha late shuru hota hai	mixed	quality+ wait-
+coaching ki fees bahut zyada hai	unhappy	price-
+teacher har doubt clear karte hain	happy	staff+
+AC repair wala aaya hi nahi do din se	unhappy	wait-
+plumber ne leak ek baar mein theek kar diya	happy	quality+
+wahi problem phir se aa gayi	unhappy	quality-
+I will never come back	unhappy	
+sab badhiya	happy	
+bekaar experience	unhappy	
+bahut hi accha laga dil khush ho gaya	happy	
+bilkul mat aana yahan	unhappy	
+five star from my side	happy	
+kya bakwaas hai yaar	unhappy	
+isse accha toh ghar pe kar leta	unhappy	
+pehle accha tha ab wo baat nahi rahi	unhappy	
+good but can be better	mixed	
+staff good service slow	mixed	staff+ wait-
+not bad at all actually	happy	
+not good	unhappy	
+accha nahi laga	unhappy	
+bura nahi tha	mixed	
+koi shikayat nahi sab theek	happy	
+facial ke baad chehre pe rashes aa gaye	unhappy	quality-
+injection lagane wali sister bahut gentle thi	happy	staff+
+appointment lene ke baad bhi line mein lagna pada	unhappy	wait-
+no waiting straight away got my turn	happy	wait+
+seats comfortable hain aur AC bhi thanda hai	happy	place+
+andhera sa hai andar lights lagwao	unhappy	place-
+location dhoondhne mein pareshani hui	unhappy	place-
+hair colour turned out exactly how I wanted	happy	quality+
+she burnt my scalp with the dryer	unhappy	quality-
+overpriced for what you get	unhappy	price-
+very reasonable rates compared to others	happy	price+
+nobody greeted us nobody took the order	unhappy	staff-
+sheets were fresh room smelled nice	happy	clean+
+makkhiyan ghoom rahi thi khane pe	unhappy	clean-
+gaadi chamka di bhai ne	happy	quality+
+oil change ke naam pe teen hazaar le liye	unhappy	price-
+discount bhi diya aur kaam bhi jaldi kiya	happy	price+ wait+
+puncture do minute mein bana diya	happy	wait+
+bahar tak line lagi thi par wait karna worth it tha	mixed	wait- quality+
+dawai se aaram mil gaya	happy	quality+
+sirf paise se matlab hai inko mareez se nahi	unhappy	price- staff-
+बाल बहुत अच्छे काटे	happy	quality+
+स्टाफ ने ठीक से बात नहीं की	unhappy	staff-
+बहुत देर तक इंतज़ार करना पड़ा	unhappy	wait-
+खाना अच्छा था लेकिन महंगा था	mixed	quality+ price-
+टॉयलेट गंदा था	unhappy	clean-
+सब कुछ बढ़िया था	happy	
+# From the project's reviewer, added after the phrases were written but before the model was scored.
+staff ne badtameezi ki	unhappy	staff-
+kuch bhi kharab nahi tha sab badhiya	happy	
+खाना ठंडा था	unhappy	quality-
+mujhe allergy ho gayi cream se	unhappy	quality-
+khana mast tha par wait bahut lamba	mixed	quality+ wait-
+waah ek ghanta lagaya	unhappy	wait-

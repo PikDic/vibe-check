@@ -1,0 +1,22 @@
+services:
+  vibecheck:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]   # put an HTTPS proxy (Caddy, nginx) in front: phones refuse the microphone without HTTPS
+    environment:
+      PUBLIC_URL: ${PUBLIC_URL:-}
+      FORWARDED_ALLOW_IPS: ${FORWARDED_ALLOW_IPS:-}   # address of that proxy, so spam limits see real visitors
+      SMTP_HOST: ${SMTP_HOST:-}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_FROM: ${SMTP_FROM:-}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASS: ${SMTP_PASS:-}
+      WA_NUMBER: ${WA_NUMBER:-}
+      WA_PHONE_ID: ${WA_PHONE_ID:-}
+      WA_TOKEN: ${WA_TOKEN:-}
+      WA_APP_SECRET: ${WA_APP_SECRET:-}
+      WA_VERIFY: ${WA_VERIFY:-}
+      WA_TEMPLATE: ${WA_TEMPLATE:-}
+      WA_TEMPLATE_LANG: ${WA_TEMPLATE_LANG:-}
+    volumes: ["data:/srv/data"]
+    restart: unless-stopped
+volumes: {data: {}}

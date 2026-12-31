@@ -1,0 +1,169 @@
+@import url(fonts.css);
+:root {
+  --sun: #ffb703;
+  --sun2: #ffcf57;
+  --ink: #1b1306;
+  --teal: #17b8a0;
+  --pink: #ffc4dc;
+  --chili: #c92a12;
+  --red: #fa5237;
+  --paper: #fff;
+  --line: #ece2cd;
+  --mute: #6a5f4b;
+  --wash: #fff3d1;
+  color-scheme: light;
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    17px/1.5 Hind,
+    system-ui,
+    sans-serif;
+  overflow-x: clip;
+}
+h1,
+h2,
+h3,
+.big {
+  font-family: Modak, Hind, system-ui, sans-serif;
+  font-weight: 400;
+  line-height: 1;
+  margin: 0;
+  letter-spacing: 0.01em;
+}
+p {
+  margin: 0;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+  min-height: 46px;
+  border: 0;
+  background: var(--wash);
+  border-radius: 23px;
+  padding: 8px 20px;
+  font-weight: 600;
+}
+button:hover {
+  filter: brightness(0.96);
+}
+button.solid,
+a.solid {
+  background: var(--ink);
+  color: #fff;
+}
+button.solid:hover {
+  filter: none;
+  background: #3b2c12;
+}
+a.solid,
+a.soft {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  border-radius: 23px;
+  padding: 8px 20px;
+  font-weight: 600;
+  text-decoration: none;
+}
+a.soft {
+  background: var(--wash);
+}
+button.plain {
+  background: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding-inline: 6px;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+a {
+  color: inherit;
+}
+input,
+select {
+  min-height: 46px;
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  color: var(--ink);
+  padding: 6px 14px;
+  width: 100%;
+}
+input:hover,
+select:hover {
+  border-color: var(--ink);
+}
+:focus-visible {
+  outline: 3px solid #0a6ddb;
+  outline-offset: 2px;
+}
+[hidden] {
+  display: none !important;
+}
+.err {
+  color: var(--chili);
+  font-weight: 600;
+  margin: 0;
+}
+.v {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.v .b {
+  fill: #fff;
+}
+.happy .b {
+  fill: var(--teal);
+}
+.v .s {
+  fill: #0002;
+}
+.v .e {
+  fill: var(--ink);
+}
+.v .m {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+.v .o {
+  fill: var(--ink);
+}
+.mixed .b {
+  fill: var(--pink);
+}
+.unhappy .b {
+  fill: var(--red);
+}
+.none .b {
+  fill: #dcd3c0;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

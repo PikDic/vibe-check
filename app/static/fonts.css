@@ -1,0 +1,42 @@
+@font-face {
+  font-family: 'Modak';
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/modak-devanagari-400.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+200C-200D, U+20B9, U+25CC;
+}
+@font-face {
+  font-family: 'Modak';
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/modak-latin-400.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+2000-206F, U+2122;
+}
+@font-face {
+  font-family: 'Hind';
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/hind-devanagari-400.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+200C-200D, U+20B9, U+25CC;
+}
+@font-face {
+  font-family: 'Hind';
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/hind-devanagari-600.woff2) format('woff2');
+  unicode-range: U+0900-097F, U+200C-200D, U+20B9, U+25CC;
+}
+@font-face {
+  font-family: 'Hind';
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/hind-latin-400.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+2000-206F, U+2122;
+}
+@font-face {
+  font-family: 'Hind';
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/hind-latin-600.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+2000-206F, U+2122;
+}
